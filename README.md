@@ -6,7 +6,7 @@
 [ReadAndShare](https://github.com/zhangti112358/ReadAndShare)
 
 现在对LLM提升人机交互效率很感兴趣。在开发一个语音交互项目：
-[TalktoComputer](https://github.com/zhangti112358/TalktoComputer)
+[UTalk](https://github.com/zhangti112358/UTalk)
 
 
 # 技能
